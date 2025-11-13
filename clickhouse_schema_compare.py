@@ -19,8 +19,6 @@ The script focuses on extracting column definitions, indexes, and specially
 handles the `rowLogAlias` column to extract any field references inside its
 ALIAS expression.
 """
-from __future__ import annotations
-
 import argparse
 import re
 from dataclasses import dataclass, field
