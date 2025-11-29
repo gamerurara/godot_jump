@@ -1,0 +1,28 @@
+[gd_scene load_steps=2 format=3 uid="uid://bx5p3hfv7nw4f"]
+
+[ext_resource type="Script" path="res://scenes/ui/victory_ui.gd" id="1_1a2p3"]
+
+[node name="VictoryUI" type="CanvasLayer"]
+layer = 2
+script = ExtResource("1_1a2p3")
+
+[node name="VictoryBanner" type="CenterContainer" parent="."]
+anchors_ready = true
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -50.0
+offset_right = 200.0
+offset_bottom = 50.0
+
+[node name="ColorRect" type="ColorRect" parent="VictoryBanner"]
+layout_mode = 2
+color = Color(1, 0.85, 0, 1)
+
+[node name="Label" type="Label" parent="VictoryBanner"]
+layout_mode = 2
+text = "VICTORY!"
+horizontal_alignment = 1
+vertical_alignment = 1
