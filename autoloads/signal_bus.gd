@@ -19,6 +19,11 @@ signal battle_won()
 signal battle_lost()
 signal dodge_status_changed(can_dodge: bool)
 
+# Player combat signals
+signal player_attacked(damage: int, position: Vector2, attack_type: String)
+signal player_skill_used(skill_id: int, position: Vector2)
+signal player_dodged(position: Vector2)
+
 # Initialize or reset signals
 func reset_battle() -> void:
-	pass
+    pass
